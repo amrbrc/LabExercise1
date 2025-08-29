@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  acctype: MyString
+  balance: 1.5
+  customer: one
+
+two:
+  acctype: MyString
+  balance: 1.5
+  customer: two
